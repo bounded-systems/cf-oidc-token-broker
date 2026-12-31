@@ -12,4 +12,4 @@ jobs:
       security: true
       test: true
       runtime: node
-      test-command: "node --test src/index.test.mjs"
+      test-command: "npm test"
